@@ -48,4 +48,10 @@ public class WebController {
         model.addAttribute("message", "고객 목록");
         return "customers";
     }
+
+    @GetMapping("/books")
+    public String book(Model model) {
+        model.addAttribute("message", "도서 목록");
+        return "books";
+    }
 } 

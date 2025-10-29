@@ -8,17 +8,63 @@
         <processorPath useClasspath="false">
           <entry name="$USER_HOME$/.gradle/caches/modules-2/files-2.1/org.projectlombok/lombok/1.18.30/f195ee86e6c896ea47a1d39defbe20eb59cd149d/lombok-1.18.30.jar" />
         </processorPath>
-        <module name="sb3_msa3.order-service.main" />
-        <module name="sb3_msa3.product-service.main" />
-        <module name="sb3_msa3.customer-service.main" />
-        <module name="sb3_msa3.gateway-service.main" />
-        <module name="sb3_msa3.eureka-server.main" />
+        <module name="pair1029.book-service.main" />
+        <module name="pair1029.order-service.main" />
+        <module name="pair1029.eureka-server.main" />
+        <module name="pair1029.customer-service.main" />
+        <module name="pair1029.gateway-service.main" />
+        <module name="pair1029.product-service.main" />
       </profile>
     </annotationProcessing>
-    <bytecodeTargetLevel target="17" />
+    <bytecodeTargetLevel target="17">
+      <module name="pair1029.main" target="11" />
+      <module name="pair1029.test" target="11" />
+    </bytecodeTargetLevel>
   </component>
   <component name="JavacSettings">
     <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="d.book-service" options="-parameters" />
+      <module name="d.book-service.main" options="-parameters" />
+      <module name="d.book-service.test" options="-parameters" />
+      <module name="d.customer-service" options="-parameters" />
+      <module name="d.customer-service.main" options="-parameters" />
+      <module name="d.customer-service.test" options="-parameters" />
+      <module name="d.eureka-server" options="-parameters" />
+      <module name="d.eureka-server.main" options="-parameters" />
+      <module name="d.eureka-server.test" options="-parameters" />
+      <module name="d.gateway-service" options="-parameters" />
+      <module name="d.gateway-service.main" options="-parameters" />
+      <module name="d.gateway-service.test" options="-parameters" />
+      <module name="d.order-service" options="-parameters" />
+      <module name="d.order-service.main" options="-parameters" />
+      <module name="d.order-service.test" options="-parameters" />
+      <module name="d.product-service" options="-parameters" />
+      <module name="d.product-service.main" options="-parameters" />
+      <module name="d.product-service.test" options="-parameters" />
+      <module name="pair1029.book-service" options="-parameters" />
+      <module name="pair1029.book-service.main" options="-parameters" />
+      <module name="pair1029.book-service.test" options="-parameters" />
+      <module name="pair1029.customer-service" options="-parameters" />
+      <module name="pair1029.customer-service.main" options="-parameters" />
+      <module name="pair1029.customer-service.test" options="-parameters" />
+      <module name="pair1029.eureka-server" options="-parameters" />
+      <module name="pair1029.eureka-server.main" options="-parameters" />
+      <module name="pair1029.eureka-server.test" options="-parameters" />
+      <module name="pair1029.gateway-service" options="-parameters" />
+      <module name="pair1029.gateway-service.main" options="-parameters" />
+      <module name="pair1029.gateway-service.test" options="-parameters" />
+      <module name="pair1029.geteway-service" options="-parameters" />
+      <module name="pair1029.geteway-service.main" options="-parameters" />
+      <module name="pair1029.geteway-service.test" options="-parameters" />
+      <module name="pair1029.order-service" options="-parameters" />
+      <module name="pair1029.order-service.main" options="-parameters" />
+      <module name="pair1029.order-service.test" options="-parameters" />
+      <module name="pair1029.product-service" options="-parameters" />
+      <module name="pair1029.product-service.main" options="-parameters" />
+      <module name="pair1029.product-service.test" options="-parameters" />
+      <module name="sb3_msa3.cust-service" options="-parameters" />
+      <module name="sb3_msa3.cust-service.main" options="-parameters" />
+      <module name="sb3_msa3.cust-service.test" options="-parameters" />
       <module name="sb3_msa3.customer-service" options="-parameters" />
       <module name="sb3_msa3.customer-service.main" options="-parameters" />
       <module name="sb3_msa3.customer-service.test" options="-parameters" />

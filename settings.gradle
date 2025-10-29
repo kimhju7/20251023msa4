@@ -1,7 +1,8 @@
-rootProject.name = 'sb3_msa3'
+rootProject.name = 'pair1029'
 
 include 'gateway-service'
 include 'eureka-server'
 include 'product-service'
 include 'order-service'
 include 'customer-service'
+include 'book-service'
